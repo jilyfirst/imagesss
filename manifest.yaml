@@ -1,6 +1,0 @@
-display_name: "SillyImages & Wardrobe"
-name: "sillyimages_wardrobe"
-version: "1.0.0"
-author: "Твое Имя"
-description: "Генерация картинок, стили и гардероб"
-main: "index.js"

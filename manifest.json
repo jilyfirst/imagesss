@@ -1,0 +1,12 @@
+{
+    "display_name": "SillyImages & Wardrobe",
+    "loading_order": 100,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "local",
+    "version": "beta 1.1",
+    "homePage": "https://github.com/jilyfirst/sillyimages_wardrobe/",
+    "auto_update": false
+}
