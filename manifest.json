@@ -1,12 +1,6 @@
-{
-    "display_name": "Inline Image Generation",
-    "loading_order": 100,
-    "requires": [],
-    "optional": [],
-    "js": "index.js",
-    "css": "style.css",
-    "author": "local",
-    "version": "beta 1.1",
-    "homePage": "https://github.com/0xl0cal/sillyimages/",
-    "auto_update": false
-}
+display_name: "SillyImages & Wardrobe"
+name: "sillyimages_wardrobe"
+version: "1.0.0"
+author: "Твое Имя"
+description: "Генерация картинок, стили и гардероб"
+main: "index.js"
